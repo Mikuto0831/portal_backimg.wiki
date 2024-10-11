@@ -15,4 +15,4 @@
 - ## 開発に参加する(整備中) 
 
 <br>
-**Background Image config for TUT portalを使用して快適な学生生活を！**
+**Background Image config for TUT portalを使用して快適な学生生活を！** 
