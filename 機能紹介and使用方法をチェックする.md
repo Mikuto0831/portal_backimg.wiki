@@ -32,3 +32,6 @@
 ![image:ダークモード設定イメージ](https://github.com/user-attachments/assets/9697554a-9f21-4d12-820f-ef3c56a9fcbe)
 
 
+<br> 
+
+**Background Image config for TUT portalを使用して快適な学生生活を！** 
