@@ -14,5 +14,6 @@
     それぞれの要望を連絡する手段を掲載しています
 - ## 開発に参加する(整備中) 
 
-<br>
+<br> 
+
 **Background Image config for TUT portalを使用して快適な学生生活を！** 
