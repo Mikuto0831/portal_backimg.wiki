@@ -3,5 +3,5 @@
 <br> <br> 
 Background Image config for TUT portal 紹介ページ<br> 
 製作日 2024/10/11<br>
-最終更新日 <br>
+最終更新日 2024/10/16 <br>
 edit Mikuto <br>
